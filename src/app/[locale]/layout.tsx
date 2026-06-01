@@ -13,6 +13,7 @@ import CartDrawer from "@/components/CartDrawer";
 import LocaleDetector from "@/components/LocaleDetector";
 import MobileCartBar from "@/components/MobileCartBar";
 import { CartProvider } from "@/context/CartContext";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 import "../globals.css";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-sans" });
@@ -73,6 +74,7 @@ export default async function LocaleLayout({
             <WhatsAppButton />
           </CartProvider>
         </NextIntlClientProvider>
+        <SpeedInsights />
       </body>
     </html>
   );
